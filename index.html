@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painéis de Executores</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #111 0%, #000 100%);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 40px;
+      text-shadow: 0 0 10px #fff;
+      text-align: center;
+    }
+
+    .painel-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      width: 90%;
+      max-width: 1200px;
+    }
+
+    .painel {
+      background: rgba(30, 30, 30, 0.9);
+      border: 2px solid transparent;
+      border-radius: 20px;
+      padding: 30px;
+      text-align: center;
+      position: relative;
+      transition: all 0.3s ease;
+      box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+    }
+
+    .painel:hover {
+      transform: translateY(-10px);
+      border-color: #fff;
+      box-shadow: 0 0 25px rgba(255, 255, 255, 0.4);
+    }
+
+    .painel img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      margin-bottom: 20px;
+      border: 3px solid #fff;
+      object-fit: cover;
+      /* Removido o filtro preto e branco */
+    }
+
+    .painel h2 {
+      margin-bottom: 10px;
+      color: #fff;
+      text-shadow: 0 0 5px #fff;
+    }
+
+    .painel p {
+      font-size: 0.9rem;
+      color: #bbb;
+      margin-bottom: 20px;
+    }
+
+    .botao {
+      display: inline-block;
+      padding: 10px 25px;
+      background: linear-gradient(90deg, #333, #000);
+      border-radius: 30px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      transition: 0.3s;
+      border: 1px solid #fff;
+    }
+
+    .botao:hover {
+      background: linear-gradient(90deg, #000, #333);
+      box-shadow: 0 0 10px #fff;
+    }
+
+    footer {
+      margin-top: 50px;
+      font-size: 0.8rem;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <h1>H Executores</h1>
+
+  <div class="painel-container">
+    <div class="painel">
+      <img src="volcano.png" alt="Logo Volcano">
+      <h2>Volcano Executor</h2>
+      <p>Executor windows: status On.</p>
+      <a href="https://volcano.wtf/" class="botao">Abrir</a>
+    </div>
+
+    <div class="painel">
+      <img src="xeno.png" alt="Logo Xeno">
+      <h2>Xeno Executor</h2>
+      <p>Executor windows: status On.</p>
+      <a href="https://www.xeno.onl/" class="botao">Abrir</a>
+    </div>
+
+    <div class="painel">
+      <img src="delta.png" alt="Logo Delta">
+      <h2>Delta Executor</h2>
+      <p>Executor android: status On.</p>
+      <a href="https://www.mediafire.com/file/oe3vp0i2l20cqkj/Delta-Executor-2.695.apk/file" class="botao">Abrir</a>
+    </div>
+
+    <div class="painel">
+      <img src="krnl.jpeg" alt="Logo KRNL">
+      <h2>KRNL Executor</h2>
+      <p>Executor android: status On.</p>
+      <a href="https://krnl.cat/" class="botao">Abrir</a>
+    </div>
+  </div>
+
+  <footer></footer>
+</body>
+</html>
